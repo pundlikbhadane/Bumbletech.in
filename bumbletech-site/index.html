@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bumble Tech — Creative Digital Agency</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<!-- ─── NAVBAR ─── -->
+<nav id="navbar">
+<div class="nav-logo">
+    <img src="logo.png" alt="BumbleTech Logo">
+</div>
+
+<style>
+.nav-logo img{
+    height: 50px;
+    width: auto;
+}
+</style>  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Work</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Get Started</a>
+  <div class="hamburger" onclick="this.classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <canvas id="particles-canvas"></canvas>
+  <div class="smoke-orb smoke-orb-1"></div>
+  <div class="smoke-orb smoke-orb-2"></div>
+
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-label">Creative Digital Agency</div>
+      <h1 class="hero-h1">We Create Ads That <span class="yellow glow-text">Grow Businesses.</span></h1>
+      <p class="hero-sub">Creative video ads, graphic design, motion graphics & digital branding for modern businesses that demand attention.</p>
+      <div class="hero-btns">
+        <a href="#portfolio" class="btn-primary">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M11.536 14.01A8.473 8.473 0 0 0 14.026 8a8.473 8.473 0 0 0-2.49-6.01l-.708.707A7.476 7.476 0 0 1 13.025 8c0 2.071-.84 3.946-2.197 5.303l.708.707z"/><path d="M10.121 12.596A6.48 6.48 0 0 0 12.025 8a6.48 6.48 0 0 0-1.904-4.596l-.707.707A5.483 5.483 0 0 1 11.025 8a5.483 5.483 0 0 1-1.61 3.89l.706.706z"/><path d="M10.025 8a4.486 4.486 0 0 1-1.318 3.182L8 10.475A3.489 3.489 0 0 0 9.025 8c0-.966-.392-1.841-1.025-2.475l.707-.707A4.486 4.486 0 0 1 10.025 8zM7 4l-3 3H1v2h3l3 3V4z"/></svg>
+          View Our Work
+        </a>
+        <a href="#contact" class="btn-secondary">
+          Contact Us →
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">200+</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">98%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">5★</div>
+          <div class="stat-label">Average Rating</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="phone-wrap">
+        <div class="phone-glow"></div>
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-tag">Now Playing</div>
+            <div class="phone-video-icon">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <div class="phone-title">Solar Energy<br>Brand Campaign</div>
+            <div class="phone-bar"></div>
+            <div style="display:flex;gap:8px;margin-top:6px;">
+              <div style="width:30px;height:3px;background:rgba(255,255,255,0.2);border-radius:2px;"></div>
+              <div style="width:60px;height:3px;background:var(--yellow);border-radius:2px;box-shadow:0 0 8px var(--yellow-glow);"></div>
+              <div style="width:50px;height:3px;background:rgba(255,255,255,0.2);border-radius:2px;"></div>
+            </div>
+            <div style="font-size:11px;color:var(--muted);margin-top:4px;">01:24 / 02:10</div>
+          </div>
+          <div class="phone-bottom-nav">
+            <div class="phone-icon-dot active"></div>
+            <div class="phone-icon-dot"></div>
+            <div class="phone-icon-dot"></div>
+            <div class="phone-icon-dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section id="about" class="section">
+  <div class="about-inner">
+    <div class="about-visual">
+      <div class="about-ring">
+        <div class="about-dot"></div>
+        <div class="about-ring-center">
+          <span>BT</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-content fade-up">
+      <div class="section-label">Who We Are</div>
+      <h2 class="section-title">About <span class="yellow">Bumble Tech</span></h2>
+      <p class="section-sub">We're a premium creative digital agency specializing in high-converting video ads, motion graphics, and brand storytelling. We partner with ambitious businesses to create content that doesn't just look great — it delivers measurable growth.</p>
+      <div class="feature-cards" style="margin-top:32px;">
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <div class="feature-text">
+            <h4>Creative Strategy</h4>
+            <p>Data-informed creative decisions backed by deep market research and brand insights.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✨</div>
+          <div class="feature-text">
+            <h4>High Quality Content</h4>
+            <p>Cinematic-grade production quality across every format — reels, ads, graphics, and more.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📈</div>
+          <div class="feature-text">
+            <h4>Result Driven</h4>
+            <p>Every project is tied to clear KPIs — reach, engagement, conversions, and brand growth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SERVICES ─── -->
+<section id="services" class="section" style="background:var(--bg2);">
+  <div class="services-header fade-up">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">Our <span class="yellow">Services</span></h2>
+    <p class="section-sub">End-to-end creative solutions that build brands, drive engagement, and convert audiences into customers.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card fade-up">
+      <div class="svc-icon">🎬</div>
+      <div class="svc-title">Reel Editing</div>
+      <p class="svc-desc">High-energy short-form videos optimized for Instagram, TikTok, and YouTube Shorts — crafted to stop the scroll.</p>
+      <span class="svc-arrow">→</span>
+    </div>
+    <div class="service-card fade-up">
+      <div class="svc-icon">⚡</div>
+      <div class="svc-title">Motion Graphics</div>
+      <p class="svc-desc">Dynamic animated visuals that bring your brand story to life with fluid transitions and cinematic effects.</p>
+      <span class="svc-arrow">→</span>
+    </div>
+    <div class="service-card fade-up">
+      <div class="svc-icon">🎨</div>
+      <div class="svc-title">Graphic Design</div>
+      <p class="svc-desc">Premium brand identity, social media creatives, and print materials that command attention and trust.</p>
+      <span class="svc-arrow">→</span>
+    </div>
+    <div class="service-card fade-up">
+      <div class="svc-icon">💻</div>
+      <div class="svc-title">Website Design</div>
+      <p class="svc-desc">Stunning, conversion-focused websites built to reflect your brand and grow your online presence.</p>
+      <span class="svc-arrow">→</span>
+    </div>
+    <div class="service-card fade-up">
+      <div class="svc-icon">🤖</div>
+      <div class="svc-title">AI Content Creation</div>
+      <p class="svc-desc">Leverage cutting-edge AI to scale content production — smarter, faster, and without sacrificing quality.</p>
+      <span class="svc-arrow">→</span>
+    </div>
+    <div class="service-card fade-up">
+      <div class="svc-icon">📡</div>
+      <div class="svc-title">Digital Marketing</div>
+      <p class="svc-desc">Full-funnel digital strategies — paid ads, social, SEO — engineered to maximize ROI and audience growth.</p>
+      <span class="svc-arrow">→</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── VIDEO PORTFOLIO ─── -->
+<section id="portfolio" class="section">
+  <div class="fade-up" style="text-align:center;margin-bottom:0;">
+    <div class="section-label">Our Work</div>
+    <h2 class="section-title">Featured <span class="yellow">Video Projects</span></h2>
+    <p class="section-sub" style="margin:0 auto;">A showcase of our finest cinematic work — each project crafted to captivate, connect, and convert.</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="video-card fade-up">
+      <div class="video-thumb">
+        <div class="video-emoji">☀️</div>
+        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+      </div>
+      <div class="video-overlay"></div>
+      <div class="video-info">
+        <div class="video-cat">Energy Sector</div>
+        <div class="video-name">Solar Advertisement</div>
+      </div>
+    </div>
+    <div class="video-card fade-up">
+      <div class="video-thumb">
+        <div class="video-emoji">🌀</div>
+        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+      </div>
+      <div class="video-overlay"></div>
+      <div class="video-info">
+        <div class="video-cat">Animation</div>
+        <div class="video-name">Motion Graphics Ad</div>
+      </div>
+    </div>
+    <div class="video-card fade-up">
+      <div class="video-thumb">
+        <div class="video-emoji">🏡</div>
+        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+      </div>
+      <div class="video-overlay"></div>
+      <div class="video-info">
+        <div class="video-cat">Real Estate</div>
+        <div class="video-name">Real Estate Reel</div>
+      </div>
+    </div>
+    <div class="video-card fade-up">
+      <div class="video-thumb">
+        <div class="video-emoji">📦</div>
+        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+      </div>
+      <div class="video-overlay"></div>
+      <div class="video-info">
+        <div class="video-cat">E-Commerce</div>
+        <div class="video-name">Product Commercial</div>
+      </div>
+    </div>
+    <div class="video-card fade-up">
+      <div class="video-thumb">
+        <div class="video-emoji">🎥</div>
+        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+      </div>
+      <div class="video-overlay"></div>
+      <div class="video-info">
+        <div class="video-cat">Film Style</div>
+        <div class="video-name">Cinematic Promo</div>
+      </div>
+    </div>
+    <div class="video-card fade-up">
+      <div class="video-thumb">
+        <div class="video-emoji">🐝</div>
+        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+      </div>
+      <div class="video-overlay"></div>
+      <div class="video-info">
+        <div class="video-cat">Branding</div>
+        <div class="video-name">Brand Promotion</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── DESIGN PORTFOLIO ─── -->
+<section id="design" class="section" style="background:var(--bg2);">
+  <div class="fade-up" style="text-align:center;">
+    <div class="section-label">Design Work</div>
+    <h2 class="section-title">Creative <span class="yellow">Design Portfolio</span></h2>
+    <p class="section-sub" style="margin:0 auto;">Premium social media designs, brand visuals, and marketing creatives that make your brand impossible to ignore.</p>
+  </div>
+  <div class="design-grid">
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">🍯</div>
+        <div class="design-label">Brand Post</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">🌙</div>
+        <div class="design-label">Dark Theme</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">🔥</div>
+        <div class="design-label">Ad Creative</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">💎</div>
+        <div class="design-label">Luxury Brand</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">🚀</div>
+        <div class="design-label">Startup Kit</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">🌊</div>
+        <div class="design-label">Social Media</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">⭐</div>
+        <div class="design-label">Story Design</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+    <div class="design-card fade-up">
+      <div class="design-inner">
+        <div class="design-emoji">🎯</div>
+        <div class="design-label">Campaign Art</div>
+      </div>
+      <div class="design-overlay"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY CHOOSE US ─── -->
+<section id="why" class="section">
+  <div class="fade-up" style="text-align:center;">
+    <div class="section-label">Our Edge</div>
+    <h2 class="section-title">Why Choose <span class="yellow">Bumble Tech</span></h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card fade-up">
+      <div class="why-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div class="why-title">Fast Delivery</div>
+      <p class="why-desc">We respect your timelines. Our streamlined workflow ensures rapid turnaround without compromising on quality.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <div class="why-title">Creative Concepts</div>
+      <p class="why-desc">Original, boundary-pushing ideas that differentiate your brand in a crowded market and leave lasting impressions.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">
+        <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="why-title">Client Support</div>
+      <p class="why-desc">Dedicated support throughout your project — responsive, proactive, and genuinely invested in your success.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div class="why-title">Professional Quality</div>
+      <p class="why-desc">Studio-grade output on every deliverable — because your brand deserves nothing less than exceptional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section id="testimonials" class="section" style="background:var(--bg2);">
+  <div class="fade-up" style="text-align:center;">
+    <div class="section-label">Client Reviews</div>
+    <h2 class="section-title">What Our <span class="yellow">Clients Say</span></h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card fade-up">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Bumble Tech transformed our brand presence completely. The reel they created for our solar campaign generated 3x more leads in the first week alone. Absolutely world-class work."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">RK</div>
+        <div>
+          <div class="testi-name">Rahul Kapoor</div>
+          <div class="testi-role">CEO, SolarNex India</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-up">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"The motion graphics they delivered were beyond what I imagined. Professional, fast, and genuinely creative. Our Instagram engagement jumped 280% after one campaign."</p>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:linear-gradient(135deg,#7c3aed,#4f46e5);">PS</div>
+        <div>
+          <div class="testi-name">Priya Sharma</div>
+          <div class="testi-role">Founder, Luminary Brands</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-up">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Working with Bumble Tech felt like having an in-house creative team on steroids. They understood our vision immediately and delivered a website that converts like crazy."</p>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:linear-gradient(135deg,#059669,#10b981);">AM</div>
+        <div>
+          <div class="testi-name">Arjun Mehta</div>
+          <div class="testi-role">Director, PropElite Realty</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+<section id="cta">
+  <div class="cta-light"></div>
+  <div class="streak streak-1"></div>
+  <div class="streak streak-2"></div>
+  <div class="streak streak-3"></div>
+  <div class="cta-inner fade-up">
+    <div class="cta-badge">🚀 Let's Work Together</div>
+    <h2 class="cta-title">Ready To <span class="yellow glow-text">Grow Your Brand?</span></h2>
+    <p class="cta-sub">Join 200+ businesses that trust Bumble Tech to create content that drives real results. Your first consultation is on us.</p>
+    <a href="#contact" class="btn-primary" style="display:inline-flex;font-size:15px;padding:16px 40px;">
+      Book Free Consultation →
+    </a>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact" class="section" style="background:var(--bg2);">
+  <div class="fade-up">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Let's <span class="yellow">Start a Project</span></h2>
+  </div>
+  <div class="contact-inner">
+    <div class="contact-info fade-up">
+      <h3>Reach Us Directly</h3>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-item-label">Phone</div>
+          <div class="contact-item-val">+91 98765 43210</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div class="contact-item-label">Email</div>
+          <div class="contact-item-val">hello@bumbletech.in</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-item-label">Location</div>
+          <div class="contact-item-val">Nagpur, Maharashtra, India</div>
+        </div>
+      </div>
+      <div class="social-row">
+        <a href="#" class="soc-btn" title="Instagram">📸</a>
+        <a href="#" class="soc-btn" title="LinkedIn">💼</a>
+        <a href="#" class="soc-btn" title="YouTube">▶️</a>
+        <a href="#" class="soc-btn" title="Twitter">🐦</a>
+        <a href="#" class="soc-btn" title="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div class="contact-form fade-up">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="John">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Doe">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="john@company.com">
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="+91 98765 43210">
+      </div>
+      <div class="form-group">
+        <label>Service Needed</label>
+        <select>
+          <option value="" disabled selected>Select a service…</option>
+          <option>Reel Editing</option>
+          <option>Motion Graphics</option>
+          <option>Graphic Design</option>
+          <option>Website Design</option>
+          <option>AI Content Creation</option>
+          <option>Digital Marketing</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tell Us About Your Project</label>
+        <textarea placeholder="Describe your project, goals, and any specific requirements…"></textarea>
+      </div>
+      <button class="btn-submit" onclick="this.textContent='✓ Message Sent! We\'ll be in touch soon.';this.style.background='#22c55e';setTimeout(()=>{this.textContent='Send Message →';this.style.background='var(--yellow)';},3000)">
+        Send Message →
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="nav-logo" style="font-size:26px;">Bumble<span style="color:var(--yellow);">Tech</span></div>
+      <p>Premium creative digital agency crafting video ads, motion graphics, and brand experiences that grow businesses.</p>
+      <div class="footer-social">
+        <a href="#" class="soc-btn">📸</a>
+        <a href="#" class="soc-btn">💼</a>
+        <a href="#" class="soc-btn">▶️</a>
+        <a href="#" class="soc-btn">🐦</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#">Reel Editing</a></li>
+        <li><a href="#">Motion Graphics</a></li>
+        <li><a href="#">Graphic Design</a></li>
+        <li><a href="#">Website Design</a></li>
+        <li><a href="#">AI Content</a></li>
+        <li><a href="#">Digital Marketing</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Work</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Legal</h5>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+        <li><a href="#">Refund Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Bumble Tech. All rights reserved. Crafted with ❤️ in Nagpur, India.</p>
+    <p style="color:rgba(255,212,0,0.5);font-size:12px;">Premium Digital Agency</p>
+  </div>
+</footer>
+
+
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>                  
